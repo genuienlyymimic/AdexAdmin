@@ -1,1 +1,4 @@
-
+[UPCOMING] Obz Update | DEC 24, 2026
+- Introduces the Obz currency to buy items.
+- Adds Obz currency display support directly on your avatar.
+- Refreshes client sync, telemetry checks, and account config hooks.
